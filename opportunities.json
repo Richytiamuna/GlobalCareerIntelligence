@@ -47,8 +47,8 @@
     "published": "2026-12-15",
     "checked": "2026-12-16",
     "status": "Ouverte",
-    "score": 85,
-    "reason": "Référence officielle VIE249469. 23/25 adéquation ; 20/25 sourcing stratégique et CAPEX, data non explicite ; 18/20 évolution ; 14/15 appels d’offres et négociation ; 10/10 périmètre Asie ; 0/5 indemnité inconnue. 24 mois, anglais C1 souhaité, visa à vérifier. Début avant octobre 2027. Identifiant historique armor conservé pour éviter un doublon avec la base initiale."
+    "score": 89,
+    "reason": "Référence officielle VIE249469. 23/25 adéquation ; 20/25 sourcing stratégique et CAPEX, data non explicite ; 18/20 évolution ; 14/15 appels d’offres et négociation ; 10/10 périmètre Asie ; 4/5 indemnité indicative de 2 592,72 €/mois, barème variable. 24 mois, anglais C1 souhaité, visa à vérifier. Début avant octobre 2027. Identifiant historique armor conservé pour éviter un doublon avec la base initiale."
   },
   {
     "id": "sop",
@@ -83,5 +83,22 @@
     "status": "Ouverte",
     "score": 95,
     "reason": "25/25 adéquation achats, supply chain et Excel ; 25/25 analyse des dépenses, risques, intelligence marché, IA et gouvernance data ; 20/20 progression commerciale et leadership ; 15/15 rotations semestrielles, formation IBEC et responsabilité progressive ; 10/10 collaboration mondiale ; 0/5 rémunération non confirmée. Cork, 24 mois, diplôme minimum 2H1 ou équivalence à confirmer ; annonce en anglais, niveau linguistique et visa non précisés. Début exact et échéance inconnus ; compatibilité octobre 2027 à confirmer. Fiche officielle invite à candidater."
+  },
+  {
+    "id": "JR-0000008888",
+    "company": "Uniphar",
+    "title": "Supply Chain Pre-Wholesale Graduate",
+    "type": "Graduate Program",
+    "domain": "Supply Chain",
+    "region": "International",
+    "country": "Irlande",
+    "url": "https://uniphar.wd3.myworkdayjobs.com/uniphar_external_careers/job/CityWest-Office/Supply-Chain-Pre-Wholesale-Graduate_JR-0000008888",
+    "deadline": "2027-01-03",
+    "start": "2027-09-06",
+    "published": null,
+    "checked": "2026-12-16",
+    "status": "Ouverte",
+    "score": 78,
+    "reason": "24/25 adéquation achats, stocks, Excel ; 16/25 analyse commerciale et budgets, digital non explicite ; 17/20 exposition transversale ; 14/15 mentorat et formation continue ; 7/10 environnement international sans mobilité confirmée ; 0/5 salaire non chiffré. 24 mois, Citywest, hybride, bachelor/master, première expérience. Langue et visa non précisés. Début avant octobre 2027. Échéance officielle 3 janvier, source secondaire contradictoire."
   }
 ]
