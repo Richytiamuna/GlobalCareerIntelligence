@@ -14,7 +14,7 @@
     "checked": "2026-12-16",
     "status": "Ouverte",
     "score": 90,
-    "reason": "25/25 adéquation ; 22/25 data et performance ; 19/20 évolution ; 14/15 rotations et responsabilités ; 10/10 international ; 0/5 rémunération inconnue. Échéance et démarrage confirmés sur fiche officielle. Droit au travail britannique préalable et absence de sponsoring signalés lors de la veille précédente ; à confirmer. Début septembre avant disponibilité cible."
+    "reason": "25/25 adéquation ; 22/25 data et performance ; 19/20 évolution ; 14/15 rotations et responsabilités ; 10/10 international ; 0/5 rémunération inconnue. Échéance et démarrage confirmés sur fiche officielle. Droit au travail britannique sans restriction préalable obligatoire et absence de sponsoring confirmés par la fiche officielle. Début septembre avant disponibilité cible."
   },
   {
     "id": "DPWORLD-2027-OPERATIONS-DK",
@@ -100,5 +100,56 @@
     "status": "Ouverte",
     "score": 78,
     "reason": "24/25 adéquation achats, stocks, Excel ; 16/25 analyse commerciale et budgets, digital non explicite ; 17/20 exposition transversale ; 14/15 mentorat et formation continue ; 7/10 environnement international sans mobilité confirmée ; 0/5 salaire non chiffré. 24 mois, Citywest, hybride, bachelor/master, première expérience. Langue et visa non précisés. Début avant octobre 2027. Échéance officielle 3 janvier, source secondaire contradictoire."
+  },
+  {
+    "type": "Graduate Program",
+    "region": "International",
+    "checked": "2026-12-16",
+    "status": "Ouverte",
+    "published": "2026-12-08",
+    "start": null,
+    "deadline": null,
+    "id": "177698",
+    "company": "Colgate-Palmolive",
+    "title": "Supply Chain Graduate",
+    "domain": "Supply Chain",
+    "country": "Royaume-Uni",
+    "url": "https://jobs.colgate.com/job/Surrey-Supply-Chain-Graduate-ENG/177698-en_GB/",
+    "score": 92,
+    "reason": "25/25 adéquation ; 23/25 analyse et demand planning ; 19/20 évolution leadership ; 15/15 rotations 24 mois ; 10/10 hub international ; 0/5 salaire inconnu. Woking, échéance glissante (pas de date fixe), début exact 2027 inconnu, visa et langue à confirmer, pas d'aide à la relocalisation."
+  },
+  {
+    "type": "Graduate Program",
+    "region": "International",
+    "checked": "2026-12-16",
+    "status": "Ouverte",
+    "published": "2026-11-30",
+    "start": null,
+    "deadline": "2027-01-15",
+    "id": "81109",
+    "company": "Vestas",
+    "title": "Supply Chain, Service & Logistics NCE Graduate Programme",
+    "domain": "Supply Chain",
+    "country": "Danemark",
+    "url": "https://careers.vestas.com/job/Aarhus-N-Supply-Chain%2C-Service-%26-Logistics%2C-NCE-Vestas-Graduate-Programme-Regi-8200/1461652433",
+    "score": 89,
+    "reason": "24/25 adéquation ; 21/25 projets supply et amélioration ; 19/20 évolution ; 15/15 deux rotations sur 24 mois ; 10/10 international ; 0/5 salaire inconnu. Aarhus, début exact 2027, langue et visa à confirmer."
+  },
+  {
+    "type": "Graduate Program",
+    "region": "International",
+    "checked": "2026-12-16",
+    "status": "Ouverte",
+    "published": null,
+    "start": "2027-09",
+    "deadline": "2026-12-27",
+    "id": "R-105816",
+    "company": "Asda",
+    "title": "Supply Chain and Logistics Graduate Programme",
+    "domain": "Supply Chain",
+    "country": "Royaume-Uni",
+    "url": "https://asda.wd103.myworkdayjobs.com/AsdaJobs/job/Supply-Chain-and-Logistics-Graduate-Programme_R-105816",
+    "score": 82,
+    "reason": "24/25 adéquation ; 21/25 analyse de grands jeux de données ; 17/20 évolution ; 13/15 expérience transverse ; 7/10 environnement britannique sans mobilité confirmée ; 0/5 salaire non chiffré. Leeds, droit au travail UK continu obligatoire, aucun sponsoring. Durée et niveau linguistique non confirmés. Échéance corps de fiche 27 décembre, en-tête 28 décembre : retenir la plus proche. Début avant octobre 2027."
   }
 ]
