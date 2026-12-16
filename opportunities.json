@@ -304,5 +304,39 @@
     "status": "Ouverte",
     "score": 76,
     "reason": "18/25 adéquation opérations sans affectation supply garantie ; 12/25 stratégie/data non explicites ; 19/20 progression management ; 14/15 programme 24 mois ; 9/10 mobilité Irlande/UK ; 4/5 salaire 37322 EUR/an. Anglais courant, droit au travail Irlande et UK sans sponsoring, diplôme 2.1 ou équivalent."
+  },
+  {
+    "id": "TRAFIGURA-2027-GENEVA",
+    "company": "Trafigura",
+    "title": "Geneva Development Graduate Programme 2027",
+    "type": "Graduate Program",
+    "domain": "Supply Chain",
+    "region": "International",
+    "country": "Suisse",
+    "url": "https://www.trafigura.com/careers/early-career-opportunities/the-development-programme/",
+    "deadline": "2027-02-07",
+    "start": "2027-10",
+    "published": null,
+    "checked": "2026-12-16",
+    "status": "Ouverte",
+    "score": 87,
+    "reason": "21/25 adéquation : diplôme quantitatif demandé, équivalence supply chain incertaine ; 23/25 analyse risques et P&L ; 19/20 évolution ; 14/15 deux rotations de 12 mois ; 10/10 flux mondiaux ; 0/5 salaire inconnu. Anglais courant selon annonce relayée, visa non confirmé. Référence interne provisoire ; lien officiel de campagne, identifiant Workday et lien individuel non accessibles. Jour exact de début inconnu."
+  },
+  {
+    "id": "TRAFIGURA-2027-SINGAPORE",
+    "company": "Trafigura",
+    "title": "Singapore Development Graduate Programme 2027",
+    "type": "Graduate Program",
+    "domain": "Supply Chain",
+    "region": "International",
+    "country": "Singapour",
+    "url": "https://www.trafigura.com/careers/early-career-opportunities/the-development-programme/",
+    "deadline": "2027-02-07",
+    "start": "2027-10",
+    "published": null,
+    "checked": "2026-12-16",
+    "status": "Ouverte",
+    "score": null,
+    "reason": "Campagne officielle ouverte, trois rotations de huit mois : Deals Desk, Operations et Trade Finance. Fiche individuelle, diplôme, langue, visa et salaire à confirmer. Référence interne provisoire ; lien officiel de campagne, identifiant Workday et lien individuel non accessibles. Jour exact de début inconnu."
   }
 ]
