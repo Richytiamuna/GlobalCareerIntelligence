@@ -11,10 +11,10 @@
     "deadline": "2026-12-31",
     "start": "2027-09",
     "published": "2026-11-02",
-    "checked": null,
-    "status": "À vérifier",
-    "score": null,
-    "reason": "Veille du 16/12 à 9 h 21 : rotations achats et supply chain, analyse de données. Droit au travail britannique préexistant requis selon la veille ; pas de sponsoring visa. Début avant octobre 2027. À revérifier sur la fiche officielle."
+    "checked": "2026-12-16",
+    "status": "Ouverte",
+    "score": 90,
+    "reason": "25/25 adéquation ; 22/25 data et performance ; 19/20 évolution ; 14/15 rotations et responsabilités ; 10/10 international ; 0/5 rémunération inconnue. Échéance et démarrage confirmés sur fiche officielle. Droit au travail britannique préalable et absence de sponsoring signalés lors de la veille précédente ; à confirmer. Début septembre avant disponibilité cible."
   },
   {
     "id": "DPWORLD-2027-OPERATIONS-DK",
@@ -32,5 +32,39 @@
     "status": "À vérifier",
     "score": null,
     "reason": "Piste de la veille du 16/12 à 9 h 21 : campagne septembre 2027, anglais et mobilité internationale annoncés. Fiche individuelle, référence officielle, durée, visa et rémunération à confirmer."
+  },
+  {
+    "id": "armor",
+    "company": "ARMOR",
+    "title": "Acheteur H/F",
+    "type": "V.I.E.",
+    "domain": "Achats",
+    "region": "International",
+    "country": "Inde",
+    "url": "https://mon-vie-via.businessfrance.fr/offres/249469",
+    "deadline": "2027-01-14",
+    "start": "2027-05-01",
+    "published": "2026-12-15",
+    "checked": "2026-12-16",
+    "status": "Ouverte",
+    "score": 85,
+    "reason": "Référence officielle VIE249469. 23/25 adéquation ; 20/25 sourcing stratégique et CAPEX, data non explicite ; 18/20 évolution ; 14/15 appels d’offres et négociation ; 10/10 périmètre Asie ; 0/5 indemnité inconnue. 24 mois, anglais C1 souhaité, visa à vérifier. Début avant octobre 2027. Identifiant historique armor conservé pour éviter un doublon avec la base initiale."
+  },
+  {
+    "id": "sop",
+    "company": "Société des Brasseries & Glacières Internationales",
+    "title": "Responsable S&OP",
+    "type": "V.I.E.",
+    "domain": "Supply Chain",
+    "region": "International",
+    "country": "Congo",
+    "url": "https://mon-vie-via.businessfrance.fr/offres/243447",
+    "deadline": "2026-12-16",
+    "start": null,
+    "published": "2026-11-16",
+    "checked": "2026-12-16",
+    "status": "À vérifier",
+    "score": 92,
+    "reason": "Référence VIE243447. Échéance aujourd’hui, ouverture effective non confirmée. 25/25 adéquation, 25/25 pilotage et analyse, 19/20 évolution, 13/15 responsabilités, 10/10 international, 0/5 indemnité inconnue. Identifiant historique sop conservé."
   }
 ]
