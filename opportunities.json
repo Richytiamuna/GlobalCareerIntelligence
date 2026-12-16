@@ -236,5 +236,39 @@
     "status": "À vérifier",
     "score": null,
     "reason": "Fiche officielle retrouvée : projets sourcing, planning, fournisseurs, stratégie, mentorat et collaboration mondiale. Diplôme pertinent ou fin d’études en 2027. Échéance, ouverture effective, durée, langue, visa et salaire à confirmer."
+  },
+  {
+    "id": "VIE249446",
+    "company": "MEOTEC",
+    "title": "Acheteur Technique Aero/défense",
+    "type": "V.I.E.",
+    "domain": "Achats",
+    "region": "International",
+    "country": "Belgique",
+    "url": "https://mon-vie-via.businessfrance.fr/offres/249446",
+    "deadline": "2027-01-10",
+    "start": "2027-03-01",
+    "published": "2026-12-11",
+    "checked": "2026-12-16",
+    "status": "Ouverte",
+    "score": 82,
+    "reason": "19/25 adéquation : diplôme ingénieur industriel ou équivalent et spécialisation achats demandés, éligibilité incertaine ; 22/25 risques, sourcing et performance fournisseurs ; 17/20 évolution ; 12/15 pilotage fournisseurs et interfaces techniques ; 8/10 mission internationale sans mobilité supplémentaire confirmée ; 4/5 indemnité indicative 2978,53 EUR/mois. Bruxelles, 12 mois, langue et visa non précisés. Début avant octobre 2027."
+  },
+  {
+    "id": "181417a7-21b4-4bbd-afd3-5e1c84e4e17f",
+    "company": "OCU Group",
+    "title": "Procurement Graduate 2027",
+    "type": "Graduate Program",
+    "domain": "Achats",
+    "region": "International",
+    "country": "Royaume-Uni",
+    "url": "https://careers.ocugroup.com/postings/181417a7-21b4-4bbd-afd3-5e1c84e4e17f",
+    "deadline": null,
+    "start": null,
+    "published": null,
+    "checked": "2026-12-16",
+    "status": "À vérifier",
+    "score": null,
+    "reason": "Fiche employeur : sourcing, appels d’offres, performance fournisseurs, analyse des dépenses et économies. Borehamwood ou Stockport. Ouverture effective, dates, durée, salaire, langue et visa à confirmer."
   }
 ]
