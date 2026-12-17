@@ -28,10 +28,10 @@
     "deadline": null,
     "start": "2027-09",
     "published": null,
-    "checked": null,
-    "status": "À vérifier",
+    "checked": "2026-12-17",
+    "status": "Ouverte",
     "score": null,
-    "reason": "Piste de la veille du 16/12 à 9 h 21 : campagne septembre 2027, anglais et mobilité internationale annoncés. Fiche individuelle, référence officielle, durée, visa et rémunération à confirmer."
+    "reason": "Piste de la veille du 16/12 à 9 h 21 : campagne septembre 2027, anglais et mobilité internationale annoncés. Fiche individuelle, référence officielle, durée, visa et rémunération à confirmer. Campagne septembre 2027 ouverte confirmée sur page officielle; anglais courant, mobilité internationale, diplôme été 2027, visa non précisé."
   },
   {
     "id": "armor",
@@ -457,5 +457,56 @@
     "status": "Ouverte",
     "score": 85,
     "reason": "24/25 achats indirects et Excel ; 25/25 modèles financiers, données fournisseurs, IA et automatisation ; 17/20 exposition finance et stratégie ; 12/15 mentorat et formation, durée non précisée ; 7/10 Dallas sans rotation internationale annoncée ; 0/5 salaire non chiffré. Diplôme décembre 2026 à juin 2027, début juin, présence sur site, anglais niveau non précisé, sponsoring non confirmé, échéance inconnue."
+  },
+  {
+    "id": "21060",
+    "company": "QinetiQ",
+    "title": "Supply Chain Graduate - GRP 2027",
+    "type": "Graduate Program",
+    "domain": "Supply Chain",
+    "region": "International",
+    "country": "Royaume-Uni",
+    "url": "https://careers.qinetiq.com/job/Farnborough-Supply-Chain-Graduate-GRP-2027-Engl/1466756533/",
+    "deadline": "2027-01-29",
+    "start": null,
+    "published": null,
+    "checked": "2026-12-17",
+    "status": "Ouverte",
+    "score": 87,
+    "reason": "25/25 adéquation achats, stocks et KPI; 24/25 modélisation data et amélioration; 17/20 CDI et développement; 12/15 rotations et mentorat; 5/10 expérience UK sans mobilité confirmée; 4/5 salaire annuel £34 000. Farnborough, durée du programme et début non précisés; anglais niveau non précisé; habilitation SC obligatoire, restrictions de nationalité possibles, seuil immigration non atteint pour résidents sous visa étudiant UK; sponsoring non confirmé."
+  },
+  {
+    "id": "VIE249360",
+    "company": "Pernod Ricard",
+    "title": "Replenishment Planner",
+    "type": "V.I.E.",
+    "domain": "Supply Chain",
+    "region": "International",
+    "country": "Allemagne",
+    "url": "https://mon-vie-via.businessfrance.fr/en/offres/249360",
+    "deadline": "2027-01-08",
+    "start": null,
+    "published": "2026-12-09",
+    "checked": "2026-12-17",
+    "status": "Ouverte",
+    "score": 85,
+    "reason": "25/25 planning, Excel et stocks; 23/25 prévisions, analyse et optimisation des outils; 16/20 progression planning régional; 12/15 projets et responsabilités, formation inconnue; 9/10 collaboration internationale DACH; 0/5 indemnité non vérifiée. Cologne, 24 mois, anglais, allemand/français appréciés; début et visa non confirmés. Index officiel détaillé, page directe dynamique."
+  },
+  {
+    "id": "VIE248978",
+    "company": "Valeo",
+    "title": "Supply Chain PTM",
+    "type": "V.I.E.",
+    "domain": "Supply Chain",
+    "region": "International",
+    "country": "Allemagne",
+    "url": "https://mon-vie-via.businessfrance.fr/offres/248978",
+    "deadline": "2026-12-31",
+    "start": "2027-02",
+    "published": "2026-12-01",
+    "checked": "2026-12-17",
+    "status": "À vérifier",
+    "score": null,
+    "reason": "Wemding, 12 mois, coordination et amélioration continue; candidature en anglais, allemand apprécié. Missions détaillées, indemnité et visa à vérifier; début hors cible. Index officiel, page directe dynamique."
   }
 ]
