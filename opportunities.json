@@ -154,8 +154,8 @@
   },
   {
     "region": "International",
-    "checked": "2026-12-16",
-    "status": "Ouverte",
+    "checked": "2026-12-17",
+    "status": "Clôturée",
     "published": null,
     "start": "2027-09",
     "deadline": "2027-01-03",
@@ -165,9 +165,9 @@
     "type": "Graduate Program",
     "domain": "Supply Chain",
     "country": "Danemark / Suède / Royaume-Uni / Allemagne",
-    "url": "https://jobs.arla.com/gb/en/job/111615/https/www.arla.com/company/job-and-career/arla-futures/graduates/supply-chain-programme/",
+    "url": "https://jobs.arla.com/gb/en/job/111615/Supply-Chain-Graduate-Programme-2027",
     "score": 88,
-    "reason": "24/25 adéquation, 22/25 digitalisation et automatisation, 18/20 leadership, 14/15 quatre rotations sur 24 mois, 10/10 mobilité dont six mois à l’étranger, 0/5 salaire inconnu. Anglais courant, diplôme obtenu entre septembre 2025 et septembre 2027, visa non précisé. Début avant octobre. Campagne ouverte depuis le 2 novembre 2026."
+    "reason": "24/25 adéquation, 22/25 digitalisation et automatisation, 18/20 leadership, 14/15 quatre rotations sur 24 mois, 10/10 mobilité dont six mois à l’étranger, 0/5 salaire inconnu. Anglais courant, diplôme obtenu entre septembre 2025 et septembre 2027, visa non précisé. Début avant octobre. Campagne ouverte depuis le 2 novembre 2026. Fiche individuelle officielle indique le 17/12/2026 que les candidatures ne sont plus ouvertes, malgré échéance initiale."
   },
   {
     "region": "International",
@@ -389,5 +389,22 @@
     "status": "À vérifier",
     "score": null,
     "reason": "Référence 8676 sur catalogue officiel, fiche individuelle non vérifiée. Source secondaire indique clôture 23 décembre 2026 ; durée, salaire, langue, visa et début à confirmer."
+  },
+  {
+    "id": "VIE248775",
+    "company": "Alstom Transport",
+    "title": "Supply Chain and Industrial Coordinator",
+    "type": "V.I.E.",
+    "domain": "Supply Chain",
+    "region": "International",
+    "country": "Canada",
+    "url": "https://mon-vie-via.businessfrance.fr/en/offres/248775",
+    "deadline": "2026-12-26",
+    "start": "2027-04-01",
+    "published": "2026-11-26",
+    "checked": "2026-12-17",
+    "status": "Ouverte",
+    "score": 97,
+    "reason": "25/25 adéquation master, ferroviaire, Power BI et Excel ; 25/25 KPI, automatisation et planning ; 19/20 évolution industrielle ; 14/15 projets transversaux ; 10/10 Canada et États-Unis ; 4/5 indemnité indicative 3265,74 EUR/mois selon Business France, barème Juristique octobre 2026 Toronto non publié, recoupement impossible. 24 mois, anglais courant, français apprécié, visa à confirmer. Début avant octobre 2027."
   }
 ]
