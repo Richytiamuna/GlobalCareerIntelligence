@@ -266,10 +266,10 @@
     "deadline": null,
     "start": null,
     "published": null,
-    "checked": "2026-12-16",
+    "checked": "2026-12-17",
     "status": "À vérifier",
     "score": null,
-    "reason": "Fiche employeur : sourcing, appels d’offres, performance fournisseurs, analyse des dépenses et économies. Borehamwood ou Stockport. Ouverture effective, dates, durée, salaire, langue et visa à confirmer."
+    "reason": "Fiche employeur : sourcing, appels d’offres, performance fournisseurs, analyse des dépenses et économies. Borehamwood ou Stockport. Ouverture effective, dates, durée, salaire, langue et visa à confirmer. Programme de 24 mois confirmé sur fiche employeur, CDI, diplôme minimum 2:2."
   },
   {
     "id": "744000148993899",
@@ -525,5 +525,39 @@
     "status": "Ouverte",
     "score": 89,
     "reason": "25/25 master supply et alternance SI; 24/25 déploiement outil, tests, reporting et conduite du changement; 17/20 évolution vers gestion de projets; 12/15 coordination et formation utilisateurs, mentorat non précisé; 7/10 mission internationale à Elsterwerda sans rotations annoncées; 4/5 indemnité indicative Business France 3027,63 EUR/mois, barème indépendant non recoupé. 12 mois, anglais C1, allemand souhaité, visa non précisé. Début avant octobre 2027. Source officielle indexée."
+  },
+  {
+    "id": "VIE249379",
+    "company": "EXPLEO FRANCE",
+    "title": "Supply-Chain Project Leader / Operational Excellence Engineer",
+    "type": "V.I.E.",
+    "domain": "Supply Chain",
+    "region": "International",
+    "country": "Italie",
+    "url": "https://mon-vie-via.businessfrance.fr/en/offres/249379",
+    "deadline": "2027-01-08",
+    "start": "2027-03-01",
+    "published": "2026-12-09",
+    "checked": "2026-12-17",
+    "status": "Ouverte",
+    "score": 89,
+    "reason": "22/25 master supply chain, deux ans de gestion de projets industriels exigés à confirmer; 23/25 business cases, sourcing et productivité, digital non explicite; 18/20 progression gestion de projets; 13/15 coordination transverse, formation non précisée; 9/10 projets Italie, France, Allemagne, Chine, Inde; 4/5 indemnité indicative Business France 3003,87 EUR/mois, barème indépendant non recoupé. Naples, 12 mois, anglais courant, italien apprécié, visa non précisé. Début avant octobre 2027."
+  },
+  {
+    "id": "3468",
+    "company": "Galliford Try",
+    "title": "Supply Chain Graduate 2027 - Infrastructure",
+    "type": "Graduate Program",
+    "domain": "Supply Chain",
+    "region": "International",
+    "country": "Royaume-Uni",
+    "url": "https://cbct.fa.em2.oraclecloud.com/hcmUI/CandidateExperience/en/sites/gallifordtrycareers/job/3468",
+    "deadline": null,
+    "start": null,
+    "published": null,
+    "checked": "2026-12-17",
+    "status": "À vérifier",
+    "score": null,
+    "reason": "Fiche officielle indexée : achats infrastructure, prévisions, performance fournisseurs et achats digitaux. Diplôme avant septembre 2027, permis britannique avant le 6 septembre et droit au travail UK sans restriction exigés. Ouverture effective, durée, salaire et début exact à confirmer."
   }
 ]
