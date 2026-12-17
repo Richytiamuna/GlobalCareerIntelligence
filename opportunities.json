@@ -423,5 +423,39 @@
     "status": "Clôturée",
     "score": null,
     "reason": "Fiche officielle indexée : Leeds, coûts, sourcing responsable, supply chain ; droit au travail UK continu obligatoire, aucun sponsoring. Début septembre 2027, jour inconnu. Fiche directe non lisible, ouverture effective, échéance, durée, langue et salaire à confirmer. Fiche officielle consultée le 17/12 : clôture annoncée le 9 décembre 2026 (champ technique 10 décembre), échéance dépassée; début septembre 2027, Leeds, droit au travail UK requis sans sponsoring, salaire non chiffré."
+  },
+  {
+    "id": "VIE249408",
+    "company": "BMS",
+    "title": "Chef de Projets Sourcing",
+    "type": "V.I.E.",
+    "domain": "Achats",
+    "region": "International",
+    "country": null,
+    "url": "https://mon-vie-via.businessfrance.fr/en/offres/249408",
+    "deadline": "2027-01-10",
+    "start": null,
+    "published": "2026-12-11",
+    "checked": "2026-12-17",
+    "status": "À vérifier",
+    "score": null,
+    "reason": "Index officiel : sourcing, analyse de marché, qualification et négociation fournisseurs, amélioration des outils. Fiche directe chargement dynamique ; pays, durée, langues, visa et indemnité non confirmés."
+  },
+  {
+    "id": "8608934002",
+    "company": "Momentum",
+    "title": "2027 Launch Graduate Program: Procurement Analyst",
+    "type": "Graduate Program",
+    "domain": "Achats",
+    "region": "International",
+    "country": "États-Unis",
+    "url": "https://job-boards.greenhouse.io/momentumcompany3/jobs/8608934002",
+    "deadline": null,
+    "start": "2027-06",
+    "published": null,
+    "checked": "2026-12-17",
+    "status": "Ouverte",
+    "score": 85,
+    "reason": "24/25 achats indirects et Excel ; 25/25 modèles financiers, données fournisseurs, IA et automatisation ; 17/20 exposition finance et stratégie ; 12/15 mentorat et formation, durée non précisée ; 7/10 Dallas sans rotation internationale annoncée ; 0/5 salaire non chiffré. Diplôme décembre 2026 à juin 2027, début juin, présence sur site, anglais niveau non précisé, sponsoring non confirmé, échéance inconnue."
   }
 ]
