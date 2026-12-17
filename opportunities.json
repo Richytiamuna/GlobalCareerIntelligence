@@ -45,10 +45,10 @@
     "deadline": "2027-01-14",
     "start": "2027-05-01",
     "published": "2026-12-15",
-    "checked": "2026-12-16",
+    "checked": "2026-12-17",
     "status": "Ouverte",
     "score": 89,
-    "reason": "Référence officielle VIE249469. 23/25 adéquation ; 20/25 sourcing stratégique et CAPEX, data non explicite ; 18/20 évolution ; 14/15 appels d’offres et négociation ; 10/10 périmètre Asie ; 4/5 indemnité indicative de 2 592,72 €/mois, barème variable. 24 mois, anglais C1 souhaité, visa à vérifier. Début avant octobre 2027. Identifiant historique armor conservé pour éviter un doublon avec la base initiale."
+    "reason": "Référence officielle VIE249469. 23/25 adéquation ; 20/25 sourcing stratégique et CAPEX, data non explicite ; 18/20 évolution ; 14/15 appels d’offres et négociation ; 10/10 périmètre Asie ; 4/5 indemnité indicative de 2 592,72 €/mois, barème variable. 24 mois, anglais C1 souhaité, visa à vérifier. Début avant octobre 2027. Identifiant historique armor conservé pour éviter un doublon avec la base initiale. Barème Juristique 01/10/2026, Bangalore : 2592,72 EUR/mois confirmé. Source : https://www.juristique.org/actualite/bareme-remuneration-vie-octobre-2026"
   },
   {
     "id": "sop",
@@ -62,10 +62,10 @@
     "deadline": "2026-12-16",
     "start": null,
     "published": "2026-11-16",
-    "checked": "2026-12-16",
-    "status": "À vérifier",
+    "checked": "2026-12-17",
+    "status": "Clôturée",
     "score": 92,
-    "reason": "Référence VIE243447. Échéance aujourd’hui, ouverture effective non confirmée. 25/25 adéquation, 25/25 pilotage et analyse, 19/20 évolution, 13/15 responsabilités, 10/10 international, 0/5 indemnité inconnue. Identifiant historique sop conservé."
+    "reason": "Référence VIE243447. Échéance aujourd’hui, ouverture effective non confirmée. 25/25 adéquation, 25/25 pilotage et analyse, 19/20 évolution, 13/15 responsabilités, 10/10 international, 0/5 indemnité inconnue. Identifiant historique sop conservé. Échéance enregistrée dépassée au 17/12/2026 ; réouverture non confirmée. Barème Juristique 01/10/2026 Congo : 3036,62 EUR/mois si République du Congo, destination exacte à confirmer."
   },
   {
     "id": "466155",
@@ -205,7 +205,7 @@
   },
   {
     "region": "International",
-    "checked": "2026-12-16",
+    "checked": "2026-12-17",
     "status": "Ouverte",
     "published": "2026-12-07",
     "start": "2027-03-01",
@@ -218,7 +218,7 @@
     "country": "Pays-Bas",
     "url": "https://mon-vie-via.businessfrance.fr/offres/249217",
     "score": 90,
-    "reason": "24/25 adéquation, 23/25 KPI et analyse causes, 18/20 évolution, 11/15 amélioration continue et coordination, 10/10 international, 4/5 indemnité indicative 3395,60 €/mois. 12 mois, master, anglais courant, visa à vérifier. Début avant octobre."
+    "reason": "24/25 adéquation, 23/25 KPI et analyse causes, 18/20 évolution, 11/15 amélioration continue et coordination, 10/10 international, 4/5 indemnité indicative 3395,60 €/mois. 12 mois, master, anglais courant, visa à vérifier. Début avant octobre. Barème Juristique 01/10/2026, Pays-Bas : 3395,60 EUR/mois confirmé. Source : https://www.juristique.org/actualite/bareme-remuneration-vie-octobre-2026"
   },
   {
     "id": "174086",
@@ -249,10 +249,10 @@
     "deadline": "2027-01-10",
     "start": "2027-03-01",
     "published": "2026-12-11",
-    "checked": "2026-12-16",
+    "checked": "2026-12-17",
     "status": "Ouverte",
     "score": 82,
-    "reason": "19/25 adéquation : diplôme ingénieur industriel ou équivalent et spécialisation achats demandés, éligibilité incertaine ; 22/25 risques, sourcing et performance fournisseurs ; 17/20 évolution ; 12/15 pilotage fournisseurs et interfaces techniques ; 8/10 mission internationale sans mobilité supplémentaire confirmée ; 4/5 indemnité indicative 2978,53 EUR/mois. Bruxelles, 12 mois, langue et visa non précisés. Début avant octobre 2027."
+    "reason": "19/25 adéquation : diplôme ingénieur industriel ou équivalent et spécialisation achats demandés, éligibilité incertaine ; 22/25 risques, sourcing et performance fournisseurs ; 17/20 évolution ; 12/15 pilotage fournisseurs et interfaces techniques ; 8/10 mission internationale sans mobilité supplémentaire confirmée ; 4/5 indemnité indicative 2978,53 EUR/mois. Bruxelles, 12 mois, langue et visa non précisés. Début avant octobre 2027. Barème Juristique 01/10/2026, Belgique : 2978,53 EUR/mois confirmé. Source : https://www.juristique.org/actualite/bareme-remuneration-vie-octobre-2026"
   },
   {
     "id": "181417a7-21b4-4bbd-afd3-5e1c84e4e17f",
@@ -354,7 +354,7 @@
     "checked": "2026-12-17",
     "status": "Ouverte",
     "score": 85,
-    "reason": "23/25 adéquation achats Bac+3 à Bac+5 ; 21/25 sourcing régional, CAPEX et appels d’offres, data non explicite ; 17/20 évolution ; 14/15 négociation et projets groupe ; 10/10 déplacements Asie ; 0/5 indemnité non confirmée. 24 mois près de Canton, anglais C1 souhaité, visa inconnu. Début avant octobre 2027. Fiche officielle indexée, accès direct dynamique."
+    "reason": "23/25 adéquation achats Bac+3 à Bac+5 ; 21/25 sourcing régional, CAPEX et appels d’offres, data non explicite ; 17/20 évolution ; 14/15 négociation et projets groupe ; 10/10 déplacements Asie ; 0/5 indemnité non confirmée. 24 mois près de Canton, anglais C1 souhaité, visa inconnu. Début avant octobre 2027. Fiche officielle indexée, accès direct dynamique. Barème Juristique 01/10/2026 : Canton/Wuhan, montant non publié de façon suffisamment fiable ; ne pas substituer le tarif autres villes. Source : https://www.juristique.org/actualite/bareme-remuneration-vie-octobre-2026"
   },
   {
     "id": "VAC-57269",
