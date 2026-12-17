@@ -353,8 +353,8 @@
     "published": "2026-12-15",
     "checked": "2026-12-17",
     "status": "Ouverte",
-    "score": 85,
-    "reason": "23/25 adéquation achats Bac+3 à Bac+5 ; 21/25 sourcing régional, CAPEX et appels d’offres, data non explicite ; 17/20 évolution ; 14/15 négociation et projets groupe ; 10/10 déplacements Asie ; 0/5 indemnité non confirmée. 24 mois près de Canton, anglais C1 souhaité, visa inconnu. Début avant octobre 2027. Fiche officielle indexée, accès direct dynamique. Barème Juristique 01/10/2026 : Canton/Wuhan, montant non publié de façon suffisamment fiable ; ne pas substituer le tarif autres villes. Source : https://www.juristique.org/actualite/bareme-remuneration-vie-octobre-2026"
+    "score": 89,
+    "reason": "23/25 adéquation ; 21/25 sourcing régional et CAPEX ; 17/20 évolution ; 14/15 négociation et projets groupe ; 10/10 déplacements Asie ; 4/5 indemnité indicative 2723,84 EUR/mois. Zhongshan (et non Canton), 24 mois, anglais C1 souhaité, visa inconnu. Début avant octobre 2027. Business France confirme le montant, concordant avec Juristique 01/10/2026 Chine autres villes : https://www.juristique.org/actualite/bareme-remuneration-vie-octobre-2026. Montant variable."
   },
   {
     "id": "VAC-57269",
@@ -406,5 +406,22 @@
     "status": "Ouverte",
     "score": 97,
     "reason": "25/25 adéquation master, ferroviaire, Power BI et Excel ; 25/25 KPI, automatisation et planning ; 19/20 évolution industrielle ; 14/15 projets transversaux ; 10/10 Canada et États-Unis ; 4/5 indemnité indicative 3265,74 EUR/mois selon Business France, barème Juristique octobre 2026 Toronto non publié, recoupement impossible. 24 mois, anglais courant, français apprécié, visa à confirmer. Début avant octobre 2027."
+  },
+  {
+    "id": "R-106246-1",
+    "company": "Asda",
+    "title": "Procurement Graduate Programme",
+    "type": "Graduate Program",
+    "domain": "Achats",
+    "region": "International",
+    "country": "Royaume-Uni",
+    "url": "https://asda.wd103.myworkdayjobs.com/AsdaJobs/job/Procurement-Graduate-Programme_R-106246-1",
+    "deadline": null,
+    "start": "2027-09",
+    "published": null,
+    "checked": "2026-12-17",
+    "status": "À vérifier",
+    "score": null,
+    "reason": "Fiche officielle indexée : Leeds, coûts, sourcing responsable, supply chain ; droit au travail UK continu obligatoire, aucun sponsoring. Début septembre 2027, jour inconnu. Fiche directe non lisible, ouverture effective, échéance, durée, langue et salaire à confirmer."
   }
 ]
