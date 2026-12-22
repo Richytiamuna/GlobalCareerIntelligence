@@ -150,7 +150,11 @@
     "country": "Royaume-Uni",
     "url": "https://asda.wd103.myworkdayjobs.com/AsdaJobs/job/Supply-Chain-and-Logistics-Graduate-Programme_R-105816",
     "score": 82,
-    "reason": "24/25 adéquation ; 21/25 analyse de grands jeux de données ; 17/20 évolution ; 13/15 expérience transverse ; 7/10 environnement britannique sans mobilité confirmée ; 0/5 salaire non chiffré. Leeds, droit au travail UK continu obligatoire, aucun sponsoring. Durée et niveau linguistique non confirmés. Échéance corps de fiche 27 décembre, en-tête 28 décembre : retenir la plus proche. Début avant octobre 2027."
+    "reason": "24/25 adéquation ; 21/25 analyse de grands jeux de données ; 17/20 évolution ; 13/15 expérience transverse ; 7/10 environnement britannique sans mobilité confirmée ; 0/5 salaire non chiffré. Leeds, droit au travail UK continu obligatoire, aucun sponsoring. Durée et niveau linguistique non confirmés. Échéance corps de fiche 27 décembre, en-tête 28 décembre : retenir la plus proche. Début avant octobre 2027.",
+    "workAuth": "independent",
+    "workNote": "Contrat local : droit continu de travailler au Royaume-Uni exigé ; aucun sponsoring pour les Graduate Programmes.",
+    "workSource": "https://www.asda.jobs/jobs/supply-chain-and-logistics-graduate-programme-in-leeds.38442",
+    "workChecked": "2026-12-22"
   },
   {
     "region": "International",
@@ -320,7 +324,11 @@
     "checked": "2026-12-18",
     "status": "Ouverte",
     "score": 87,
-    "reason": "21/25 adéquation : diplôme quantitatif demandé, équivalence supply chain incertaine ; 23/25 analyse risques et P&L ; 19/20 évolution ; 14/15 deux rotations de 12 mois ; 10/10 flux mondiaux ; 0/5 salaire inconnu. Anglais courant selon annonce relayée, visa non confirmé. Identifiant interne historique conservé pour le suivi. Référence officielle Workday R-019195 et fiche individuelle avec bouton Apply confirmées le 18/12/2026. Jour exact de début inconnu."
+    "reason": "21/25 adéquation : diplôme quantitatif demandé, équivalence supply chain incertaine ; 23/25 analyse risques et P&L ; 19/20 évolution ; 14/15 deux rotations de 12 mois ; 10/10 flux mondiaux ; 0/5 salaire inconnu. Anglais courant selon annonce relayée, visa non confirmé. Identifiant interne historique conservé pour le suivi. Référence officielle Workday R-019195 et fiche individuelle avec bouton Apply confirmées le 18/12/2026. Jour exact de début inconnu.",
+    "workAuth": "unknown",
+    "workNote": "Contrat local de deux ans ; sponsoring et conditions de droit au travail non confirmés sur la page officielle du programme.",
+    "workSource": "https://www.trafigura.com/careers/early-career-opportunities/the-development-programme/",
+    "workChecked": "2026-12-22"
   },
   {
     "id": "TRAFIGURA-2027-SINGAPORE",
@@ -337,7 +345,11 @@
     "checked": "2026-12-18",
     "status": "Ouverte",
     "score": null,
-    "reason": "Campagne officielle ouverte, trois rotations de huit mois : Deals Desk, Operations et Trade Finance. Fiche individuelle, diplôme, langue, visa et salaire à confirmer. Identifiant interne historique conservé pour le suivi. Référence officielle Workday R-019196 et fiche individuelle avec bouton Apply confirmées le 18/12/2026. Jour exact de début inconnu."
+    "reason": "Campagne officielle ouverte, trois rotations de huit mois : Deals Desk, Operations et Trade Finance. Fiche individuelle, diplôme, langue, visa et salaire à confirmer. Identifiant interne historique conservé pour le suivi. Référence officielle Workday R-019196 et fiche individuelle avec bouton Apply confirmées le 18/12/2026. Jour exact de début inconnu.",
+    "workAuth": "unknown",
+    "workNote": "Contrat local de deux ans ; sponsoring et conditions de droit au travail non confirmés sur la page officielle du programme.",
+    "workSource": "https://www.trafigura.com/careers/early-career-opportunities/the-development-programme/",
+    "workChecked": "2026-12-22"
   },
   {
     "id": "VIE249467",
@@ -422,7 +434,11 @@
     "checked": "2026-12-17",
     "status": "Clôturée",
     "score": null,
-    "reason": "Fiche officielle indexée : Leeds, coûts, sourcing responsable, supply chain ; droit au travail UK continu obligatoire, aucun sponsoring. Début septembre 2027, jour inconnu. Fiche directe non lisible, ouverture effective, échéance, durée, langue et salaire à confirmer. Fiche officielle consultée le 17/12 : clôture annoncée le 9 décembre 2026 (champ technique 10 décembre), échéance dépassée; début septembre 2027, Leeds, droit au travail UK requis sans sponsoring, salaire non chiffré."
+    "reason": "Fiche officielle indexée : Leeds, coûts, sourcing responsable, supply chain ; droit au travail UK continu obligatoire, aucun sponsoring. Début septembre 2027, jour inconnu. Fiche directe non lisible, ouverture effective, échéance, durée, langue et salaire à confirmer. Fiche officielle consultée le 17/12 : clôture annoncée le 9 décembre 2026 (champ technique 10 décembre), échéance dépassée; début septembre 2027, Leeds, droit au travail UK requis sans sponsoring, salaire non chiffré.",
+    "workAuth": "independent",
+    "workNote": "Contrat local : droit continu de travailler au Royaume-Uni exigé ; aucun sponsoring pour les Graduate Programmes.",
+    "workSource": "https://www.asda.jobs/jobs/supply-chain-and-logistics-graduate-programme-in-leeds.38442",
+    "workChecked": "2026-12-22"
   },
   {
     "id": "VIE249408",
