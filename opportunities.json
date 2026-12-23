@@ -718,5 +718,26 @@
     "workNote": "Contrat local à temps plein, sans fin fixe selon la FAQ employeur. Poste au Danemark. Droit au travail et sponsoring non précisés dans l’annonce et la FAQ.",
     "workSource": "https://implementconsultinggroup.com/overlay/young-professionals",
     "workChecked": "2026-12-22"
+  },
+  {
+    "id": "13338",
+    "company": "National Grid",
+    "title": "Graduate Analyst - Strategic Supplier Management, IT & Digital",
+    "type": "Graduate Program",
+    "domain": "Achats",
+    "region": "International",
+    "country": "Royaume-Uni",
+    "url": "https://jobs-ats.nationalgrid.com/job/Warwick-Graduate-Analyst-Strategic-Supplier-Management%2C-IT-%26-Digital%2C-Warwick-CV34-6DA/1448860300/",
+    "deadline": null,
+    "start": "2027-09-27",
+    "published": null,
+    "checked": "2026-12-23",
+    "status": "Ouverte",
+    "score": 91,
+    "reason": "24/25 adéquation supply chain et SI ; 25/25 KPI fournisseurs, IA, automatisation et gouvernance ; 18/20 progression vers poste permanent ; 15/15 trois rotations, mentorat et formation Agile ; 5/10 rotations nationales UK ; 4/5 salaire 38472 GBP/an. 18 mois, anglais niveau non précisé, échéance glissante. Permis UK exigé au démarrage et examen théorique avant assessment centre.",
+    "workAuth": "independent",
+    "workNote": "Contrat local, droit au travail UK préalable sans sponsoring actuel ou futur exigé en règle générale ; exception possible pour compétences rares, non promise. Trois rotations de six mois au Royaume-Uni. Permis britannique valide au 27/09/2027.",
+    "workSource": "https://jobs-ats.nationalgrid.com/job/Warwick-Graduate-Analyst-Strategic-Supplier-Management%2C-IT-%26-Digital%2C-Warwick-CV34-6DA/1448860300/",
+    "workChecked": "2026-12-23"
   }
 ]
