@@ -138,8 +138,8 @@
   {
     "type": "Graduate Program",
     "region": "International",
-    "checked": "2026-12-16",
-    "status": "Ouverte",
+    "checked": "2026-12-29",
+    "status": "Clôturée",
     "published": null,
     "start": "2027-09",
     "deadline": "2026-12-27",
@@ -234,12 +234,16 @@
     "country": "Chine",
     "url": "https://www.jobs.atlascopcogroup.com/job/Edwards-Evolve-China-Global-Procurement-%26-Supply-Chain-Graduate-Programme/174086-en_US/",
     "deadline": null,
-    "start": null,
+    "start": "2027-07",
     "published": null,
-    "checked": "2026-12-16",
+    "checked": "2026-12-29",
     "status": "À vérifier",
     "score": null,
-    "reason": "Fiche officielle retrouvée : projets sourcing, planning, fournisseurs, stratégie, mentorat et collaboration mondiale. Diplôme pertinent ou fin d’études en 2027. Échéance, ouverture effective, durée, langue, visa et salaire à confirmer."
+    "reason": "Fiche officielle retrouvée : projets sourcing, planning, fournisseurs, stratégie, mentorat et collaboration mondiale. Diplôme pertinent ou fin d’études en 2027. Échéance, ouverture effective, durée, langue, visa et salaire à confirmer.",
+    "workAuth": "unknown",
+    "workNote": "Contrat local en Chine, programme de deux ans, mobilité en Chine et mission internationale de six mois. Chinois et anglais courants. Sponsoring non précisé dans l'annonce.",
+    "workSource": "https://www.jobs.atlascopcogroup.com/job/Edwards-Evolve-Global-Procurement-%26-Supply-Chain-Graduate/174086-en_US/",
+    "workChecked": "2026-12-29"
   },
   {
     "id": "VIE249446",
